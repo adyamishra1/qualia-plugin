@@ -46,7 +46,7 @@ Each new profile request for the same person updates their stored profile. That 
 
 What Qualia does **not** store: writing samples, drafts, messages and threads. They are sent to the AI language model that produces the result, then discarded.
 
-**Usage records:** every call also creates a usage record: your account, the tool or endpoint, the time, the credits used and, for profile requests, a one-way hash of the person ID and the word count. These records are kept for billing and security.
+**Usage and security records:** every call also creates a usage record: your account, the tool or endpoint, the time, the credits used and, for profile requests, a one-way hash of the person ID and the word count. Security and deletion audit logs hold the same kind of one-way hash, never a name, email address or text. These records are kept for billing, security and proof of deletion.
 
 **Who can see it:** only the Qualia account that created a profile can read it, through the API or these tools. Qualia staff access stored data only to operate the service, for support and security. Qualia does not sell this data, does not use it for advertising, and does not use it to train public AI models.
 
@@ -58,7 +58,9 @@ What Qualia does **not** store: writing samples, drafts, messages and threads. T
 
 ## Where profile data comes from
 
-Only from what the user supplies in the request. Qualia does not search the web, buy data, or look people up in any other source. A profile is only as good as the sample you provide. With no writing sample, Qualia has nothing to profile, and the skill tells you so instead of guessing.
+Only from what the user supplies in the request. The plugin's tools do not search the web, buy data, or look people up in any other source. A profile is only as good as the sample you provide.
+
+Separately from this plugin, Qualia's REST API offers an optional Attio CRM integration. If a customer connects their own Attio workspace, Qualia can find and update that contact in the customer's Attio by email address. It is off unless the customer turns it on, and none of the four tools above use it. With no writing sample, Qualia has nothing to profile, and the skill tells you so instead of guessing.
 
 ## AI model processing
 
