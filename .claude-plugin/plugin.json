@@ -1,8 +1,8 @@
 {
-  "name": "qualia",
+  "name": "recipient-intelligence",
   "displayName": "Qualia",
   "description": "Recipient Intelligence for Claude: profile how a person communicates from a sample of their own writing, then adapt your draft or plan a reply to fit them.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
     "name": "Qualia AI",
     "email": "hello@qualiaai.co",
